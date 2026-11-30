@@ -1,0 +1,697 @@
+[
+  {
+    "id": 1,
+    "code": "Chương 1",
+    "title": "Tổng quan về An toàn thông tin",
+    "shortTitle": "Tổng quan ATTT",
+    "pdfFile": "CSATTT-Chuong 1 - Tong quan ve ATTT.pdf",
+    "pdfUrl": "/pdfs/chuong-1.pdf",
+    "totalPages": 55,
+    "summary": "Giới thiệu bối cảnh thế giới kết nối (IoT/IoE), khái niệm Hệ thống thông tin (IS), An toàn thông tin (InfoSec), 3 thuộc tính cốt lõi CIA (Bí mật – Toàn vẹn – Sẵn dùng), 4 thành phần của ATTT, 7 vùng cơ sở hạ tầng CNTT cùng các mối đe dọa đặc trưng, và nguyên tắc Phòng vệ nhiều lớp có chiều sâu (Defence in Depth).",
+    "sections": [
+      {
+        "id": "ch1-1",
+        "title": "1.1 Khái quát về An toàn thông tin & Hệ thống thông tin",
+        "slideRange": "Tr. 6–28",
+        "startPage": 6,
+        "definitions": [
+          {
+            "term": "Hệ thống thông tin (IS)",
+            "desc": "Hệ thống tích hợp các thành phần phục vụ thu thập, lưu trữ, xử lý thông tin và chuyển giao thông tin, tri thức, sản phẩm số."
+          },
+          {
+            "term": "HTTT dựa trên máy tính (CBIS)",
+            "desc": "Gồm 6 thành phần: Phần cứng (Hardware), Phần mềm (Software), Cơ sở dữ liệu (Databases), Mạng (Networks), Quy trình (Procedures) và Con người (People)."
+          },
+          {
+            "term": "An toàn thông tin (Information Security)",
+            "desc": "Việc bảo vệ chống truy nhập (access), sử dụng (use), tiết lộ (disclose), sửa đổi (modify) hoặc phá hủy (destroy) thông tin một cách trái phép."
+          },
+          {
+            "term": "An toàn hệ thống thông tin (ISS)",
+            "desc": "Việc đảm bảo 3 thuộc tính an ninh, an toàn của HTTT: Bí mật (Confidentiality), Toàn vẹn (Integrity), Sẵn dùng (Availability)."
+          }
+        ],
+        "keyPoints": [
+          "Hai lĩnh vực chính của ATTT: An toàn CNTT (IT Security – bảo vệ hệ thống khỏi tấn công mạng) và Đảm bảo thông tin (Information Assurance – đảm bảo không mất thông tin khi có sự cố, thường dùng offsite backup).",
+          "Mô hình tháp 4 loại HTTT theo đối tượng sử dụng: Hệ thống xử lý giao dịch (TPS – Nhân viên), HTTT quản lý (MIS – Quản lý bộ phận), Hệ thống trợ giúp ra quyết định (DSS – Quản lý cao cấp), HTTT điều hành (EIS – Giám đốc điều hành)."
+        ]
+      },
+      {
+        "id": "ch1-2",
+        "title": "1.2 Các yêu cầu đảm bảo ATTT (Mô hình CIA)",
+        "slideRange": "Tr. 29–34",
+        "startPage": 29,
+        "definitions": [
+          {
+            "term": "Tính bí mật (Confidentiality)",
+            "desc": "Chỉ người dùng có thẩm quyền mới được truy nhập thông tin (dữ liệu cá nhân, sở hữu trí tuệ, an ninh quốc gia). Thường bảo vệ bằng mã hóa, VPN."
+          },
+          {
+            "term": "Tính toàn vẹn (Integrity)",
+            "desc": "Thông tin chỉ có thể được sửa đổi bởi người dùng có thẩm quyền; gắn với tính hợp lệ (validity) và chính xác (accuracy) của dữ liệu."
+          },
+          {
+            "term": "Tính sẵn dùng (Availability)",
+            "desc": "Thông tin có thể truy nhập bởi người dùng hợp pháp bất cứ khi nào có yêu cầu."
+          }
+        ],
+        "keyPoints": [
+          "Công thức đo tỷ lệ sẵn dùng: A = Uptime / (Uptime + Downtime).",
+          "Các chỉ số đo tính sẵn dùng khác: thời gian trung bình giữa các sự cố (MTBF), thời gian trung bình sửa chữa (MTTR)."
+        ]
+      },
+      {
+        "id": "ch1-3",
+        "title": "1.3 Các thành phần của An toàn thông tin",
+        "slideRange": "Tr. 35–39",
+        "startPage": 35,
+        "definitions": [],
+        "keyPoints": [
+          "An toàn máy tính và dữ liệu: bảo vệ HĐH, ứng dụng, điều khiển truy nhập, mã hóa, chống mã độc, sao lưu dự phòng.",
+          "An ninh mạng: tường lửa, proxy, VPN, SSL/TLS, PGP, IDS/IPS, giám sát mạng.",
+          "Quản lý ATTT: Quản lý rủi ro (Nhận dạng, Đánh giá) và Thực thi quản lý (Plan – Do/Implement – Monitor – Control).",
+          "Chính sách ATTT: 3 mức – Vật lý (Physical), Tổ chức (Organizational), và Logic (Logical)."
+        ]
+      },
+      {
+        "id": "ch1-4",
+        "title": "1.4 Các mối đe dọa trong 7 vùng hạ tầng CNTT",
+        "slideRange": "Tr. 40–48",
+        "startPage": 40,
+        "definitions": [],
+        "keyPoints": [
+          "1. Vùng người dùng (User): thiếu ý thức, vi phạm chính sách, đưa USB/CD cá nhân, nhân viên bất mãn phá hoại.",
+          "2. Vùng máy trạm (Workstation): truy nhập trái phép, lỗ hổng HĐH/ứng dụng máy trạm, virus & mã độc.",
+          "3. Vùng mạng LAN: truy nhập vật lý trái phép, lỗ hổng máy chủ LAN, người dùng giả mạo và lộ dữ liệu trên WLAN.",
+          "4. Vùng LAN-to-WAN: thăm dò/quét cổng trái phép, lỗ hổng router/firewall, tải file không rõ nguồn gốc.",
+          "5. Vùng WAN (Internet): môi trường mở, dữ liệu truyền dạng rõ, dễ bị nghe trộm, tấn công DoS/DDoS, email chứa mã độc.",
+          "6. Vùng truy nhập từ xa (Remote Access): tấn công vét cạn (brute force) mật khẩu, đánh cắp thông tin bí mật từ xa.",
+          "7. Vùng hệ thống/ứng dụng (Systems/Applications): truy nhập trái phép trung tâm dữ liệu, sự cố máy chủ sẵn dùng cao, an ninh điện toán đám mây."
+        ]
+      },
+      {
+        "id": "ch1-5",
+        "title": "1.5 Mô hình tổng quát & Phòng vệ nhiều lớp (Defence in Depth)",
+        "slideRange": "Tr. 49–55",
+        "startPage": 49,
+        "definitions": [
+          {
+            "term": "Phòng vệ nhiều lớp có chiều sâu (Defence in Depth)",
+            "desc": "Nguyên tắc chủ đạo xuyên suốt: tạo nhiều lớp bảo vệ kết hợp nhau, vì một công cụ riêng rẽ không thể đảm bảo an toàn."
+          }
+        ],
+        "keyPoints": [
+          "Không tồn tại HTTT an toàn tuyệt đối; cần cân bằng 3 yếu tố: Tính hữu dụng (Usability) – Chi phí (Cost) – An toàn (Security).",
+          "Mô hình tổng quát gồm 3 lớp chính: (1) An ninh tổ chức (Plant Security: bảo vệ vật lý, chính sách & thủ tục), (2) An ninh mạng (Network Security: DMZ, tường lửa, VPN), (3) An ninh hệ thống (System Integrity: hardening, quản trị tài khoản, quản lý bản vá, chống malware)."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "Tam giác CIA: Confidentiality (Bí mật), Integrity (Toàn vẹn), Availability (Sẵn dùng).",
+      "Công thức sẵn dùng: A = Uptime / (Uptime + Downtime).",
+      "Mô hình tháp HTTT: TPS (Nhân viên) → MIS (Quản lý bộ phận) → DSS (Quản lý cao cấp) → EIS (Giám đốc điều hành).",
+      "Vùng WAN là nơi dễ gặp DoS/DDoS và nghe trộm nhất; Vùng người dùng đe dọa lớn nhất là thiếu ý thức an ninh.",
+      "Nguyên tắc cơ bản: Phòng vệ nhiều lớp có chiều sâu (Defence in Depth) với 3 lớp: An ninh tổ chức – An ninh mạng – An ninh hệ thống."
+    ],
+    "comparisons": [
+      {
+        "title": "An toàn CNTT (IT Security) vs Đảm bảo thông tin (Information Assurance)",
+        "headers": ["Tiêu chí", "An toàn CNTT (IT Security)", "Đảm bảo thông tin (IA)"],
+        "rows": [
+          ["Trọng tâm", "Bảo vệ các hệ thống CNTT khỏi các cuộc tấn công mạng", "Đảm bảo thông tin không bị mất khi xảy ra sự cố, thảm họa"],
+          ["Biện pháp điển hình", "Tường lửa, mã hóa, kiểm soát truy nhập, chống malware", "Sao lưu dự phòng ngoại vi (offsite backup), kế hoạch phục hồi"]
+        ]
+      },
+      {
+        "title": "Phân biệt vi phạm 3 thuộc tính CIA",
+        "headers": ["Tình huống", "Thuộc tính bị vi phạm", "Ví dụ điển hình"],
+        "rows": [
+          ["Đọc trộm dữ liệu không có quyền", "Bí mật (Confidentiality)", "Nghe lén gói tin, đọc file mật trái phép"],
+          ["Sửa đổi trái phép nội dung", "Toàn vẹn (Integrity)", "Chèn mã SQL sửa bảng điểm, sửa thông điệp trên đường truyền"],
+          ["Ngăn cản truy cập hợp pháp", "Sẵn dùng (Availability)", "Tấn công DoS/DDoS làm sập máy chủ web"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "code": "Chương 2",
+    "title": "Lỗ hổng bảo mật & Điểm yếu hệ thống",
+    "shortTitle": "Lỗ hổng & Điểm yếu",
+    "pdfFile": "CSATTT-Chuong 2 - Cac lo hong bao mat & diem yeu he thong.pdf",
+    "pdfUrl": "/pdfs/chuong-2.pdf",
+    "totalPages": 43,
+    "summary": "Phân biệt điểm yếu hệ thống (Weakness) và lỗ hổng bảo mật (Vulnerability), mức độ nghiêm trọng của lỗ hổng, 5 nhóm lỗ hổng phổ biến trong HĐH & phần mềm ứng dụng (tràn bộ đệm, không kiểm tra đầu vào, lỗi điều khiển truy nhập, lỗi xác thực/mật mã, lỗi thao tác file & Race Condition), cách quản lý/vá lỗ hổng và các công cụ rà quét.",
+    "sections": [
+      {
+        "id": "ch2-1",
+        "title": "2.1 Tổng quan về Điểm yếu hệ thống & Lỗ hổng bảo mật",
+        "slideRange": "Tr. 3–20",
+        "startPage": 3,
+        "definitions": [
+          {
+            "term": "Điểm yếu hệ thống (System Weakness)",
+            "desc": "Các lỗi hay khiếm khuyết (thiết kế, cài đặt, phần cứng hoặc phần mềm) tồn tại trong hệ thống (đã biết & đã sửa, đã biết & chưa sửa, hoặc chưa biết)."
+          },
+          {
+            "term": "Lỗ hổng bảo mật (Security Vulnerability)",
+            "desc": "Một điểm yếu trong hệ thống cho phép kẻ tấn công khai thác gây tổn hại đến các thuộc tính an ninh, an toàn (CIA) của hệ thống."
+          }
+        ],
+        "keyPoints": [
+          "Phân loại mức độ nghiêm trọng theo Microsoft (4 mức): Nguy hiểm (Critical), Quan trọng (Important), Trung bình (Moderate), Thấp (Low).",
+          "Phân loại 3 mức phổ biến khác: Cao (High), Trung bình (Medium), Thấp (Low).",
+          "Các thành phần dễ phát sinh lỗ hổng: phần cứng, nhân HĐH, trình điều khiển, dịch vụ mạng (web, CSDL, DNS), trình duyệt và ứng dụng."
+        ]
+      },
+      {
+        "id": "ch2-2",
+        "title": "2.2 Các dạng lỗ hổng phổ biến trong HĐH & Ứng dụng",
+        "slideRange": "Tr. 21–39",
+        "startPage": 21,
+        "definitions": [
+          {
+            "term": "Lỗi tràn bộ đệm (Buffer Overflow)",
+            "desc": "Xảy ra khi ứng dụng ghi dữ liệu vượt khỏi phạm vi bộ đệm trên Stack (lưu tham số gọi hàm, biến cục bộ) hoặc Heap (bộ nhớ cấp phát động)."
+          },
+          {
+            "term": "Không kiểm tra đầu vào (Unvalidated Input)",
+            "desc": "Không kiểm tra định dạng, kích thước, ký tự đặc biệt của dữ liệu nhập (form text, URL, file, tham số dòng lệnh) → dẫn đến lỗi ứng dụng hoặc chèn mã SQL."
+          },
+          {
+            "term": "Điều kiện đua tranh (Race Condition)",
+            "desc": "Xảy ra khi sự thay đổi trật tự của 2 hay nhiều sự kiện làm thay đổi hành vi hệ thống (VD: lợi dụng file tạm thời dùng chung để đánh cắp cặp khóa)."
+          }
+        ],
+        "keyPoints": [
+          "Phòng chống tràn bộ đệm: kiểm tra mã nguồn thủ công/tự động, bật DEP (Data Execution Prevention – cấm chạy mã trong Stack), dùng Stack Canary.",
+          "Phòng chống lỗi điều khiển truy nhập: không chạy ứng dụng dưới quyền root/admin, áp dụng nguyên tắc quyền tối thiểu (least privilege), xóa quyền mặc định 'everyone'.",
+          "Lỗi xác thực & mật mã: lưu mật khẩu dạng rõ (plaintext), mật khẩu yếu, dùng thuật toán lạc hậu (DES, MD4, MD5), khóa ngắn."
+        ]
+      },
+      {
+        "id": "ch2-3",
+        "title": "2.3 Quản lý, khắc phục lỗ hổng & Công cụ rà quét",
+        "slideRange": "Tr. 40–43",
+        "startPage": 40,
+        "definitions": [],
+        "keyPoints": [
+          "Biện pháp thiết yếu đầu tiên: thường xuyên cập nhật thông tin lỗ hổng từ nguồn chính thức: CVE (cve.mitre.org), CVE Details, NVD (NIST), OWASP.",
+          "Định kỳ cài đặt bản vá (patch) HĐH và ứng dụng; siết chặt chính sách tài khoản; đặt lớp phòng vệ ngoài (firewall, proxy).",
+          "Công cụ quét cổng: Nmap, Angry IP Scanner, SuperScan.",
+          "Công cụ quét lỗ hổng hệ thống: Microsoft Baseline Security Analyzer (MBSA), Nessus.",
+          "Công cụ quét lỗ hổng Web: Acunetix, IBM AppScan, Beyond Security AVDS, SQLMap."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "Không phải mọi lỗi tràn bộ đệm đều có thể bị khai thác, nhưng nó chiếm tỷ lệ lớn trong các lỗ hổng nghiêm trọng (VD: sâu SQL Slammer, MS Blast).",
+      "Stack lưu tham số gọi hàm và biến cục bộ; Heap là vùng nhớ cấp phát động dùng chung.",
+      "Biện pháp đầu tiên trong quản lý lỗ hổng: thường xuyên cập nhật thông tin lỗ hổng từ các trang chính thức (CVE, NVD, OWASP).",
+      "Luôn chạy ứng dụng với quyền tối thiểu, tuyệt đối không dùng quyền root/admin cho dịch vụ thông thường."
+    ],
+    "comparisons": [
+      {
+        "title": "Điểm yếu hệ thống (Weakness) vs Lỗ hổng bảo mật (Vulnerability)",
+        "headers": ["Tiêu chí", "Điểm yếu hệ thống (Weakness)", "Lỗ hổng bảo mật (Vulnerability)"],
+        "rows": [
+          ["Bản chất", "Bất kỳ lỗi, khiếm khuyết nào về thiết kế/cài đặt phần cứng, phần mềm", "Điểm yếu có thể bị kẻ tấn công khai thác gây tổn hại đến CIA"],
+          ["Quan hệ", "Tập hợp rộng hơn; mọi hệ thống đều có điểm yếu", "Tập con của điểm yếu có khả năng bị khai thác an ninh"]
+        ]
+      },
+      {
+        "title": "Phân nhóm công cụ rà quét trong Chương 2",
+        "headers": ["Nhóm công cụ", "Mục đích", "Công cụ tiêu biểu (theo Slide)"],
+        "rows": [
+          ["Quét cổng (Port Scanner)", "Phát hiện cổng mở và dịch vụ đang chạy", "Nmap, Angry IP Scanner, SuperScan"],
+          ["Quét lỗ hổng hệ thống", "Phát hiện lỗ hổng HĐH & cấu hình", "Nessus, Microsoft Baseline Security Analyzer"],
+          ["Quét lỗ hổng Web", "Tìm lỗi SQLi, XSS trên ứng dụng Web", "Acunetix, IBM AppScan, SQLMap"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "code": "Chương 3",
+    "title": "Các dạng tấn công & Phần mềm độc hại",
+    "shortTitle": "Tấn công & Mã độc",
+    "pdfFile": "CSATTT-Chuong 3 - Cac dang tan cong & cac phan mem doc hai.pdf",
+    "pdfUrl": "/pdfs/chuong-3.pdf",
+    "totalPages": 115,
+    "summary": "Trình bày mối quan hệ Tấn công = Mối đe dọa + Lỗ hổng, phân loại 4 dạng tấn công và 2 kiểu chủ động/thụ động, các công cụ hỗ trợ tấn công, cơ chế & phòng chống các dạng tấn công phổ biến (mật khẩu, SQL Injection, DoS/DDoS/SYN Flood/Smurf, IP Spoofing, Sniffing, MITM, Social Engineering, Phishing/Pharming) và phân loại chi tiết Phần mềm độc hại (Malware).",
+    "sections": [
+      {
+        "id": "ch3-1",
+        "title": "3.1 Khái quát về Mối đe dọa, Lỗ hổng và Tấn công",
+        "slideRange": "Tr. 3–11",
+        "startPage": 3,
+        "definitions": [
+          {
+            "term": "Tấn công = Mối đe dọa + Lỗ hổng",
+            "desc": "Không thể triệt tiêu hết mối đe dọa, nhưng có thể giảm thiểu lỗ hổng để giảm nguy cơ tấn công thành công."
+          }
+        ],
+        "keyPoints": [
+          "4 loại tấn công chính: Giả mạo (Fabrication – vi phạm xác thực), Chặn bắt (Interception – vi phạm bí mật), Gây ngắt quãng (Interruption – vi phạm sẵn dùng), Sửa đổi (Modification – vi phạm toàn vẹn).",
+          "2 kiểu tấn công: Tấn công chủ động (Active – làm thay đổi dữ liệu/hệ thống, đột nhập) và Tấn công thụ động (Passive – nghe trộm, giám sát lưu lượng, không làm thay đổi hệ thống)."
+        ]
+      },
+      {
+        "id": "ch3-2",
+        "title": "3.2 Các công cụ hỗ trợ tấn công",
+        "slideRange": "Tr. 12–21",
+        "startPage": 12,
+        "definitions": [],
+        "keyPoints": [
+          "Công cụ quét lỗ hổng: MBSA, Nessus, Acunetix.",
+          "Công cụ quét cổng (TCP/UDP 0–65535; 0–1024 là cổng chuẩn): Nmap, Angry IP Scanner, SuperScan. Nguyên tắc: đóng mọi cổng không dùng.",
+          "Công cụ nghe lén (Sniffers): Wireshark, Tcpdump, WinPcap/Pcap.",
+          "Công cụ ghi phím gõ (Keyloggers): dạng phần cứng (khớp nối bàn phím) hoặc phần mềm (nhúng vào ứng dụng lừa người dùng cài)."
+        ]
+      },
+      {
+        "id": "ch3-3",
+        "title": "3.3 Các dạng tấn công phá hoại thường gặp",
+        "slideRange": "Tr. 22–90",
+        "startPage": 22,
+        "definitions": [
+          {
+            "term": "SQL Injection (Chèn mã SQL)",
+            "desc": "Chèn mã SQL độc hại vào dữ liệu đầu vào chưa lọc (VD: ' OR 1=1-- hoặc ';DELETE FROM...) để vượt xác thực, đánh cắp dữ liệu (UNION SELECT), hoặc chiếm quyền qua xp_cmdshell."
+          },
+          {
+            "term": "SYN Flood & Smurf (DoS)",
+            "desc": "SYN Flood khai thác bắt tay 3 bước TCP làm tràn bảng Backlog; Smurf gửi ICMP Ping giả mạo IP nạn nhân tới địa chỉ quảng bá (broadcast)."
+          },
+          {
+            "term": "Phishing vs Pharming",
+            "desc": "Phishing lừa người dùng click vào trang giả mạo qua email/tin nhắn; Pharming tấn công trình duyệt/file hosts/DNS khiến gõ đúng địa chỉ nhưng bị chuyển hướng sang web độc hại."
+          }
+        ],
+        "keyPoints": [
+          "Tấn công mật khẩu: Từ điển (Dictionary) và Vét cạn (Brute force). Phòng chống: mật khẩu >= 8 ký tự gồm chữ hoa, thường, số, ký tự đặc biệt; đổi định kỳ.",
+          "Phòng chống SQLi: lọc dữ liệu đầu vào, dùng Stored Procedure / Parameterized Query, không dùng user sa/root, rà quét bằng SQLMap/Acunetix.",
+          "DDoS dùng mạng máy tính ma (Botnet/Zombies); Reflective DDoS dùng thêm máy trung gian (Reflectors) phản chiếu lưu lượng về nạn nhân.",
+          "IP Spoofing (giả mạo IP nguồn), Sniffing (nghe trộm gói tin), Man-in-the-Middle (chặn giữa để xem và sửa đổi), Mail Bombing (DoS qua email), Backdoor (cửa hậu), Social Engineering (lừa đảo tâm lý như Nigeria 4-1-9)."
+        ]
+      },
+      {
+        "id": "ch3-4",
+        "title": "3.4 Các dạng phần mềm độc hại (Malware)",
+        "slideRange": "Tr. 91–115",
+        "startPage": 91,
+        "definitions": [
+          {
+            "term": "Virus",
+            "desc": "Cần chương trình chủ, có khả năng tự nhân bản & lây nhiễm khi chương trình chủ chạy. Vòng đời 4 giai đoạn: Nằm im → Phát tán → Kích hoạt → Thực thi."
+          },
+          {
+            "term": "Sâu máy tính (Worm)",
+            "desc": "KHÔNG cần chương trình chủ, tự động lây lan qua mạng (email, thực thi từ xa, đăng nhập từ xa) không cần người dùng kích hoạt. VD: Code Red, Nimda."
+          },
+          {
+            "term": "Trojan Horse & Logic Bomb & Zombie",
+            "desc": "Trojan đội lốt phần mềm hữu ích; Logic Bomb nhúng sẵn và kích nổ theo điều kiện/ngày giờ; Zombie (bot) chiếm quyền máy để gửi spam/DDoS."
+          }
+        ],
+        "keyPoints": [
+          "Phân loại theo chương trình chủ: Cần chương trình chủ (Backdoors, Logic bombs, Trojan horses, Viruses) vs Không cần chương trình chủ (Worms, Zombie, Rootkits, Adware & Spyware).",
+          "Các loại virus: Boot virus, File virus, Macro virus (viết bằng VBA trên MS Office – từng chiếm ~2/3 lượng virus), Email virus.",
+          "Quy trình xử lý khi nhiễm virus: Phát hiện → Nhận dạng → Loại bỏ."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "Tấn công = Mối đe dọa + Lỗ hổng.",
+      "4 loại tấn công: Fabrication (Giả mạo), Interception (Chặn bắt), Interruption (Ngắt quãng), Modification (Sửa đổi).",
+      "Phân biệt 4 cổng chuẩn hay hỏi: 80/443 (Web), 25 (SMTP), 53 (DNS), 1433 (MS SQL Server).",
+      "4 giai đoạn vòng đời Virus: Nằm im → Phát tán → Kích hoạt → Thực thi.",
+      "Code Red khai thác tràn bộ đệm file .ida của MS IIS; Nimda lây đa kênh và lan nhanh nhất Internet sau 22 phút."
+    ],
+    "comparisons": [
+      {
+        "title": "Virus vs Worm (Sâu) vs Trojan Horse",
+        "headers": ["Tiêu chí", "Virus", "Worm (Sâu)", "Trojan Horse"],
+        "rows": [
+          ["Cần chương trình chủ?", "Có", "Không (chạy độc lập)", "Có (đội lốt phần mềm sạch)"],
+          ["Tự nhân bản?", "Có (khi người dùng chạy file)", "Có (tự động qua mạng)", "Không tự nhân bản"],
+          ["Cơ chế lây lan", "Chèn mã vào file, boot sector, macro", "Khai thác lỗ hổng mạng, email, chia sẻ", "Lừa người dùng tải và cài đặt"]
+        ]
+      },
+      {
+        "title": "Phishing vs Pharming",
+        "headers": ["Tiêu chí", "Phishing", "Pharming"],
+        "rows": [
+          ["Bản chất", "Kỹ nghệ xã hội (lừa người dùng)", "Kỹ thuật (tấn công file hosts / DNS / trình duyệt)"],
+          ["Hành vi nạn nhân", "Click vào link giả trong email/tin nhắn", "Gõ đúng địa chỉ web nhưng vẫn bị chuyển sang web giả"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "code": "Chương 4",
+    "title": "Đảm bảo ATTT dựa trên mã hóa",
+    "shortTitle": "Mã hóa & PKI",
+    "pdfFile": "CSATTT-Chuong 4 - Dam bao ATTT dua tren ma hoa.pdf",
+    "pdfUrl": "/pdfs/chuong-4.pdf",
+    "totalPages": 144,
+    "summary": "Chương trọng tâm nhất về mật mã học: thuật ngữ cơ bản, Nguyên lý Kerckhoff, phương pháp mã hóa cổ điển (thay thế, hoán vị, XOR, Vernam), mã hóa đối xứng (DES, 3DES, AES), mã hóa bất đối xứng (RSA chi tiết & ví dụ tính toán), hàm băm (MDC, MAC, MD5, SHA), Chữ ký số (RSA, DSA), Chứng chỉ số, PKI và các giao thức bảo mật (SSL/TLS, SET, PGP).",
+    "sections": [
+      {
+        "id": "ch4-1",
+        "title": "4.1 Khái quát về Mã hóa thông tin & Nguyên lý Kerckhoff",
+        "slideRange": "Tr. 3–20",
+        "startPage": 3,
+        "definitions": [
+          {
+            "term": "Nguyên lý Kerckhoff",
+            "desc": "Tính an toàn của một hệ mã hóa không nên phụ thuộc vào việc giữ bí mật giải thuật mã hóa, mà chỉ nên phụ thuộc vào việc giữ bí mật khóa mã."
+          },
+          {
+            "term": "Không gian khóa (Keyspace)",
+            "desc": "Tổng số khóa có thể có của một hệ mã hóa. Với khóa k bit, không gian khóa là 2^k."
+          },
+          {
+            "term": "Thám mã (Cryptanalysis)",
+            "desc": "Quá trình giải mã bản mã (ciphertext) mà không có trước thông tin về giải thuật và/hoặc khóa mã."
+          }
+        ],
+        "keyPoints": [
+          "Một hệ mã hóa (Cryptosystem) gồm 2 thành phần chính: Giải thuật (Algorithm) và Không gian khóa (Keyspace).",
+          "Vai trò của mã hóa: đảm bảo Bí mật, Toàn vẹn, Xác thực và Chống chối bỏ (Non-repudiation).",
+          "Hai chế độ xử lý: Mã hóa dòng (Stream cipher – từng bit/byte) và Mã hóa khối (Block cipher – từng khối cố định)."
+        ]
+      },
+      {
+        "id": "ch4-2",
+        "title": "4.2 Các phương pháp mã hóa cổ điển & cơ bản",
+        "slideRange": "Tr. 21–37",
+        "startPage": 21,
+        "definitions": [],
+        "keyPoints": [
+          "Thay thế (Substitution): Caesar (dịch vòng k ký tự), Affine E(x)=(ax+b) mod 26 với gcd(a,26)=1, Vigenère (đa bảng).",
+          "Hoán vị (Transposition): giữ nguyên ký tự, thay đổi vị trí sắp xếp.",
+          "Phương pháp XOR: ứng dụng tính chất (A ⊕ K) ⊕ K = A.",
+          "Phương pháp Vernam (One-time pad): dùng chuỗi khóa ngẫu nhiên dài bằng bản rõ, mỗi ký tự khóa chỉ dùng 1 lần."
+        ]
+      },
+      {
+        "id": "ch4-3",
+        "title": "4.3 Mã hóa khóa đối xứng (DES, 3DES, AES)",
+        "slideRange": "Tr. 38–65",
+        "startPage": 38,
+        "definitions": [
+          {
+            "term": "DES (Data Encryption Standard)",
+            "desc": "Mã hóa khối 64 bit, khóa 64 bit (56 bit hiệu dụng + 8 bit kiểm tra chẵn lẻ), 16 vòng Feistel (E → XOR → S-box → P). Hiện không còn an toàn do không gian khóa 2^56 nhỏ."
+          },
+          {
+            "term": "Triple DES (3DES)",
+            "desc": "Áp dụng DES 3 lần theo chuẩn EDE: C = E_K3(D_K2(E_K1(P))). Độ dài khóa hiệu dụng 168 bit (3 khóa độc lập) hoặc 112 bit (K1 = K3)."
+          },
+          {
+            "term": "AES (Rijndael – NIST 2001)",
+            "desc": "Mã hóa khối 128 bit (ma trận state 4x4), mạng hoán vị-thay thế (SPN). Khóa 128/192/256 bit tương ứng 10/12/14 vòng lặp. Mỗi vòng chính gồm: SubBytes → ShiftRows → MixColumns → AddRoundKey."
+          }
+        ],
+        "keyPoints": [
+          "Đặc điểm mã hóa đối xứng: dùng 1 khóa chung, khóa ngắn (64–256 bit), tốc độ rất nhanh, nhưng khó quản lý và phân phối khóa."
+        ]
+      },
+      {
+        "id": "ch4-4",
+        "title": "4.4 Mã hóa khóa bất đối xứng (RSA) & Hàm băm (MD5, SHA)",
+        "slideRange": "Tr. 66–102",
+        "startPage": 66,
+        "definitions": [
+          {
+            "term": "Thuật toán RSA (Rivest – Shamir – Adleman, 1977)",
+            "desc": "Dựa trên bài toán khó phân tích số nguyên lớn n = p × q. Khóa công khai (n, e), khóa riêng (n, d) với (d × e) mod φ(n) = 1. Mã hóa: c = m^e mod n; Giải mã: m = c^d mod n."
+          },
+          {
+            "term": "Hàm băm (Hash Function)",
+            "desc": "Ánh xạ đầu vào độ dài bất kỳ sang chuỗi đầu ra độ dài cố định (Message Digest). Gồm không khóa (MDC: OWHF, CRHF) và có khóa (MAC/HMAC)."
+          }
+        ],
+        "keyPoints": [
+          "RSA khuyến nghị kích thước khóa >= 2048 bit (p, q cỡ 1024 bit, |p-q| đủ lớn, không dùng e hoặc d quá nhỏ).",
+          "MD5 (Rivest, 1991): đầu ra 128 bit (32 ký tự hex), xử lý khối 512 bit trên 4 từ 32 bit (A, B, C, D).",
+          "SHA-1 (NSA, 1995): đầu ra 160 bit (40 ký tự hex), 5 từ 32 bit (A, B, C, D, E). SHA-2: 224/256/384/512 bit. SHA-3 (2012): đầu ra linh hoạt."
+        ]
+      },
+      {
+        "id": "ch4-5",
+        "title": "4.5 Chữ ký số, Chứng chỉ số, PKI & Giao thức (SSL/TLS, SET, PGP)",
+        "slideRange": "Tr. 103–144",
+        "startPage": 103,
+        "definitions": [
+          {
+            "term": "Chữ ký số (Digital Signature)",
+            "desc": "Người gửi băm thông điệp rồi ký chuỗi băm bằng KHÓA RIÊNG của mình; người nhận kiểm tra bằng KHÓA CÔNG KHAI của người gửi. Đảm bảo toàn vẹn, xác thực và chống chối bỏ."
+          },
+          {
+            "term": "Chứng chỉ số & PKI",
+            "desc": "Chứng chỉ số gắn khóa công khai với danh tính thực thể, được ký bởi CA tin cậy. PKI gồm: CA, RA, VA, Central Directory (CD), Certificate Management System."
+          }
+        ],
+        "keyPoints": [
+          "SSL/TLS: dùng mã hóa công khai để trao đổi khóa phiên, dùng mã hóa đối xứng để mã hóa dữ liệu phiên, dùng MAC để đảm bảo toàn vẹn. Gồm 4 giao thức con: Handshake, Change Cipher Spec, Alert, Record.",
+          "SET (Visa & MasterCard): thanh toán điện tử an toàn bằng thẻ tín dụng.",
+          "PGP (Philip Zimmermann, 1991 – RFC 3156): bảo mật email/file kết hợp mã hóa đối xứng, bất đối xứng và chữ ký số."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "DES: khối 64 bit, khóa thực 56 bit, 16 vòng Feistel.",
+      "AES: khối 128 bit, khóa 128/192/256 bit → 10/12/14 vòng (vòng cuối không có MixColumns).",
+      "RSA: n = p·q, φ(n) = (p-1)(q-1), e·d ≡ 1 (mod φ(n)), C = M^e mod n, M = C^d mod n.",
+      "MD5 = 128 bit (32 hex); SHA-1 = 160 bit (40 hex); SHA-256 = 256 bit.",
+      "Mã hóa RSA dùng Public Key của NGƯỜI NHẬN; Ký số RSA dùng Private Key của NGƯỜI GỬI."
+    ],
+    "comparisons": [
+      {
+        "title": "Mã hóa đối xứng vs Mã hóa bất đối xứng",
+        "headers": ["Tiêu chí", "Đối xứng (DES, 3DES, AES)", "Bất đối xứng (RSA, ElGamal)"],
+        "rows": [
+          ["Số lượng khóa", "1 khóa bí mật dùng chung", "Cặp khóa: Public key & Private key"],
+          ["Kích thước khóa", "Ngắn (56 – 256 bit)", "Lớn (1024 – 3072+ bit)"],
+          ["Tốc độ", "Rất nhanh (phù hợp dữ liệu lớn)", "Chậm (phù hợp trao đổi khóa, ký số)"],
+          ["Phân phối khóa", "Khó khăn (cần kênh an toàn)", "Thuận lợi (Public key công bố rộng rãi)"]
+        ]
+      },
+      {
+        "title": "MDC (Hàm băm không khóa) vs MAC (Hàm băm có khóa)",
+        "headers": ["Tiêu chí", "MDC (MD5, SHA)", "MAC / HMAC"],
+        "rows": [
+          ["Đầu vào", "Chỉ có thông điệp", "Thông điệp + Khóa bí mật"],
+          ["Đảm bảo toàn vẹn", "Cần kết hợp chữ ký số / kênh tin cậy", "Tự đảm bảo toàn vẹn và xác thực nguồn gốc"],
+          ["Ứng dụng", "Tạo checksum, băm trước khi ký số", "Giao thức SSL/TLS, IPSec"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "code": "Chương 5",
+    "title": "Các kỹ thuật & Công nghệ đảm bảo ATTT",
+    "shortTitle": "Truy nhập, Firewall & IDS/IPS",
+    "pdfFile": "CSATTT-Chuong 5 - Cac ky thuat & cong nghe dam bao ATTT.pdf",
+    "pdfUrl": "/pdfs/chuong-5.pdf",
+    "totalPages": 86,
+    "summary": "Gồm 3 trụ cột công nghệ bảo vệ hệ thống: (1) Điều khiển truy nhập (3 dịch vụ AAA, 4 mô hình DAC/MAC/RBAC/Rule-Based, Bell-LaPadula, 5 công nghệ xác thực từ mật khẩu đến sinh trắc học); (2) Tường lửa (lọc gói, proxy/WAF, stateful vs stateless, hạn chế của firewall); (3) Hệ thống phát hiện và ngăn chặn xâm nhập IDS/IPS (NIDS/HIDS, Signature-based vs Anomaly-based).",
+    "sections": [
+      {
+        "id": "ch5-1",
+        "title": "5.1 Điều khiển truy nhập (Access Control)",
+        "slideRange": "Tr. 3–53",
+        "startPage": 3,
+        "definitions": [
+          {
+            "term": "3 dịch vụ của Điều khiển truy nhập",
+            "desc": "Xác thực (Authentication – xác minh danh tính), Trao quyền (Authorization – cấp quyền truy nhập tài nguyên), Quản trị (Administration – thêm/sửa/xóa tài khoản & quyền)."
+          },
+          {
+            "term": "Mô hình Bell-LaPadula (trong MAC)",
+            "desc": "Mô hình bảo mật đa cấp quân sự theo nguyên tắc 'Đọc xuống – Ghi lên' (chỉ đọc đối tượng cùng mức hoặc thấp hơn; chỉ ghi đối tượng cùng mức hoặc cao hơn) để chống rò rỉ thông tin mật."
+          }
+        ],
+        "keyPoints": [
+          "3 yếu tố xác thực: Cái bạn biết (mật khẩu, PIN), Cái bạn có (thẻ thông minh, token), Bạn là ai (sinh trắc học: vân tay, mống mắt, khuôn mặt).",
+          "4 biện pháp điều khiển truy nhập: DAC (tùy chọn – chủ sở hữu quyết định, cài bằng ACM/ACL), MAC (bắt buộc – theo nhãn bảo mật), RBAC (dựa trên vai trò), Rule-Based (dựa trên tập luật như Firewall).",
+          "5 công nghệ xác thực: Mật khẩu (Password & OTP), Khóa mã/Chứng chỉ số, Thẻ thông minh (Smartcard – 2 yếu tố: thẻ + PIN), Thẻ bài (Token – mạnh hơn smartcard do có CPU/bộ nhớ tốt hơn), Sinh trắc học (bảo mật cao, luôn đi cùng chủ thể nhưng chi phí đắt, chậm, có sai số nhiễu)."
+        ]
+      },
+      {
+        "id": "ch5-2",
+        "title": "5.2 Tường lửa (Firewall)",
+        "slideRange": "Tr. 54–67",
+        "startPage": 54,
+        "definitions": [
+          {
+            "term": "Tường lửa (Firewall)",
+            "desc": "Thiết bị phần cứng hoặc công cụ phần mềm đặt ở cổng vào mạng nội bộ để kiểm soát toàn bộ gói tin ra/vào theo tập luật an ninh."
+          }
+        ],
+        "keyPoints": [
+          "Các loại tường lửa: Lọc gói tin (Packet-Filtering ở lớp IP), Cổng ứng dụng (Application-level gateway / Proxy / WAF), Cổng chuyển mạch (Circuit-level gateway).",
+          "Stateful Firewall (lọc có trạng thái – nhớ trạng thái kết nối đang hoạt động) an toàn hơn Stateless Firewall (lọc từng gói rời rạc, dễ bị giả mạo).",
+          "4 kỹ thuật kiểm soát của Firewall: Kiểm soát dịch vụ, Kiểm soát hướng, Kiểm soát người dùng, Kiểm soát hành vi.",
+          "4 hạn chế cốt lõi của Firewall: không chống được tấn công không đi qua nó; không chống tấn công hướng dữ liệu/lỗ hổng phần mềm; không chống hiểm họa nội bộ; không ngăn được file nhiễm virus/malware."
+        ]
+      },
+      {
+        "id": "ch5-3",
+        "title": "5.3 Hệ thống phát hiện & ngăn chặn xâm nhập (IDS/IPS)",
+        "slideRange": "Tr. 68–86",
+        "startPage": 68,
+        "definitions": [
+          {
+            "term": "IDS vs IPS",
+            "desc": "IDS (Intrusion Detection System) chủ yếu giám sát và cảnh báo thụ động; IPS (Intrusion Prevention System) đặt trực tiếp trên đường truyền (inline) và có thể chủ động ngăn chặn xâm nhập."
+          }
+        ],
+        "keyPoints": [
+          "Phân loại theo nguồn dữ liệu: NIDS (giám sát lưu lượng mạng – VD: Snort) và HIDS (giám sát sự kiện trên máy chủ/host – VD: OSSEC).",
+          "Phân loại theo kỹ thuật phân tích: Dựa trên chữ ký (Signature-based / Misuse) và Dựa trên bất thường (Anomaly-based – dùng thống kê, học máy HMM, khai phá dữ liệu, mạng nơ-ron)."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "DAC dùng ACM (Ma trận) và ACL (Danh sách); chủ sở hữu có quyền cấp/hủy quyền.",
+      "Bell-LaPadula (MAC): Đọc xuống (No Read Up) – Ghi lên (No Write Down).",
+      "Smartcard và Token đều là xác thực 2 yếu tố; Token thường có năng lực tính toán cao hơn Smartcard.",
+      "Firewall KHÔNG chống được tấn công nội bộ và KHÔNG diệt virus trong file đính kèm.",
+      "NIDS tiêu biểu: Snort; HIDS tiêu biểu: OSSEC."
+    ],
+    "comparisons": [
+      {
+        "title": "IDS vs IPS",
+        "headers": ["Tiêu chí", "IDS (Phát hiện xâm nhập)", "IPS (Ngăn chặn xâm nhập)"],
+        "rows": [
+          ["Vị trí triển khai", "Nối song song (switch/router/card mạng)", "Đặt trực tiếp trên đường truyền (inline)"],
+          ["Hành động khi phát hiện", "Ghi log và gửi cảnh báo cho quản trị viên", "Chủ động chặn/dừng gói tin và kết nối độc hại"],
+          ["Ảnh hưởng lưu lượng", "Không làm chậm đường truyền chính", "Có thể gây trễ hoặc chặn nhầm nếu cấu hình sai"]
+        ]
+      },
+      {
+        "title": "Phát hiện theo Chữ ký (Signature) vs Bất thường (Anomaly)",
+        "headers": ["Tiêu chí", "Signature-based (Chữ ký)", "Anomaly-based (Bất thường)"],
+        "rows": [
+          ["Cơ chế", "So khớp với CSDL dấu hiệu/luật tấn công đã biết", "So sánh với hồ sơ (profile) hành vi bình thường"],
+          ["Phát hiện tấn công mới", "Không (chưa có chữ ký trong CSDL)", "Có tiềm năng phát hiện tấn công mới (zero-day)"],
+          ["Tốc độ & Tài nguyên", "Nhanh, tốn ít tài nguyên", "Chậm hơn, tốn nhiều tài nguyên huấn luyện/phân tích"],
+          ["Cảnh báo sai (False Positive)", "Thấp", "Tương đối cao"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "code": "Chương 6",
+    "title": "Quản lý, Chính sách & Pháp luật ATTT",
+    "shortTitle": "Quản lý & Pháp luật",
+    "pdfFile": "CSATTT-Chuong 6 - Quan ly, chinh sach & phap luat ATTT.pdf",
+    "pdfUrl": "/pdfs/chuong-6.pdf",
+    "totalPages": 53,
+    "summary": "Trình bày khái niệm tài sản ATTT, tiến trình Quản lý ATTT liên tục theo chu trình PDCA, 4 phương pháp đánh giá rủi ro (Baseline, Informal, Detailed, Combined), bộ tiêu chuẩn ISO/IEC 27000 (27001 & 27002), phân biệt Luật – Chính sách – Đạo đức, hệ thống pháp luật ATTT quốc tế và Việt Nam (Luật ATTT mạng 2015, Luật An ninh mạng 2018).",
+    "sections": [
+      {
+        "id": "ch6-1",
+        "title": "6.1 Quản lý ATTT & Đánh giá rủi ro",
+        "slideRange": "Tr. 3–20",
+        "startPage": 3,
+        "definitions": [
+          {
+            "term": "Tài sản ATTT (Asset)",
+            "desc": "Thông tin, thiết bị (phần cứng, phần mềm) hoặc các thành phần hỗ trợ hoạt động liên quan đến thông tin."
+          },
+          {
+            "term": "Quản lý ATTT",
+            "desc": "Tiến trình liên tục nhằm bảo vệ tài sản quan trọng với chi phí phù hợp, trả lời 3 câu hỏi: Tài sản nào cần bảo vệ? Đe dọa nào có thể có? Biện pháp ứng phó nào?"
+          }
+        ],
+        "keyPoints": [
+          "4 phương pháp tiếp cận đánh giá rủi ro:",
+          "• Đường cơ sở (Baseline): áp dụng mức kiểm soát chuẩn cơ bản; chi phí thấp nhưng có thể không vừa vặn với từng tổ chức.",
+          "• Không chính thức (Informal): dựa vào chuyên gia nội bộ/tư vấn, nhanh, rẻ nhưng không toàn diện.",
+          "• Phân tích chi tiết (Detailed): đánh giá chính thức, toàn diện theo nhiều giai đoạn; rất chính xác nhưng tốn thời gian & chi phí (phù hợp chính phủ, ngân hàng, viễn thông).",
+          "• Kết hợp (Combined): áp dụng Baseline cho toàn hệ thống → Informal cho phần trọng yếu → Detailed cho đánh giá toàn diện."
+        ]
+      },
+      {
+        "id": "ch6-2",
+        "title": "6.2 Bộ tiêu chuẩn quản lý ATTT ISO/IEC 27000",
+        "slideRange": "Tr. 21–30",
+        "startPage": 21,
+        "definitions": [
+          {
+            "term": "ISO/IEC 27001",
+            "desc": "Tiêu chuẩn về Hệ thống quản lý ATTT (ISMS), triển khai theo chu trình PDCA (Plan – Do – Check – Act)."
+          },
+          {
+            "term": "ISO/IEC 27002",
+            "desc": "Gồm 127 điều khuyến nghị về quản lý ATTT (tiền thân là ISO/IEC 17799 năm 2000)."
+          }
+        ],
+        "keyPoints": [
+          "Plan (Lập kế hoạch): xác định phạm vi, chính sách ISMS, đánh giá rủi ro, chọn mục tiêu & biện pháp kiểm soát.",
+          "Do (Thực hiện): thực thi kế hoạch xử lý rủi ro, triển khai kiểm soát, đào tạo nhận thức, quy trình ứng phó sự cố.",
+          "Check (Kiểm tra): giám sát, đánh giá hiệu quả ISMS, kiểm toán (audit) nội bộ.",
+          "Act (Hành động): thực hiện cải tiến, hành động sửa chữa và phòng ngừa."
+        ]
+      },
+      {
+        "id": "ch6-3",
+        "title": "6.3 Pháp luật, Chính sách & Đạo đức ATTT",
+        "slideRange": "Tr. 31–53",
+        "startPage": 31,
+        "definitions": [
+          {
+            "term": "Chính sách (Policy)",
+            "desc": "Các 'luật' nội bộ quy định hành vi chấp nhận được của nhân viên trong tổ chức. Phải đáp ứng: Phổ biến (Dissemination), Xem xét (Review), Có thể hiểu (Comprehension)."
+          },
+          {
+            "term": "Luật ATTT mạng Việt Nam (86/2015/QH13)",
+            "desc": "Thông qua 11/2015, hiệu lực từ 01/07/2016, gồm 8 chương và 54 điều – cơ sở pháp lý quan trọng nhất về ATTT tại Việt Nam."
+          },
+          {
+            "term": "Luật An ninh mạng Việt Nam (2018)",
+            "desc": "Thông qua 06/2018, hiệu lực từ 01/01/2019 – quy định phòng ngừa, đấu tranh, xử lý vi phạm pháp luật trên không gian mạng."
+          }
+        ],
+        "keyPoints": [
+          "Các kiểu luật: Luật dân sự (Civil), Luật hình sự (Criminal), Luật công cộng (Public).",
+          "Luật quốc tế & Mỹ tiêu biểu: CFAA 1986 (tội phạm máy tính), HIPAA 1996 (riêng tư y tế), FOIA 1966 (tự do thông tin), Công ước Budapest/Hội đồng Châu Âu về chống tội phạm mạng 2001, Hiệp ước TRIPS (WTO).",
+          "Đạo đức ATTT: ngành CNTT/ATTT hiện CHƯA có bộ quy tắc ứng xử bắt buộc (các quy tắc của ACM, ISSA chỉ mang tính khuyến nghị)."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "Tiền thân của bộ ISO/IEC 27000 là ISO/IEC 17799 (năm 2000).",
+      "ISO/IEC 27001 triển khai ISMS theo chu trình PDCA; ISO/IEC 27002 gồm 127 điều khuyến nghị.",
+      "Luật ATTT mạng Việt Nam: 86/2015/QH13, hiệu lực 01/07/2016, 8 chương 54 điều.",
+      "Luật An ninh mạng Việt Nam: thông qua 06/2018, hiệu lực 01/01/2019.",
+      "CNTT & ATTT chưa có bộ quy tắc ứng xử bắt buộc (ACM, ISSA chỉ khuyến nghị)."
+    ],
+    "comparisons": [
+      {
+        "title": "Luật (Law) vs Chính sách (Policy) vs Đạo đức (Ethics)",
+        "headers": ["Tiêu chí", "Luật (Law)", "Chính sách (Policy)", "Đạo đức (Ethics)"],
+        "rows": [
+          ["Phạm vi áp dụng", "Toàn quốc gia / quốc tế", "Nội bộ cơ quan, tổ chức", "Cộng đồng, xã hội, nghề nghiệp"],
+          ["Tính bắt buộc", "Bắt buộc, có chế tài nhà nước", "Bắt buộc trong nội bộ tổ chức", "Tự nguyện / khuyến nghị theo chuẩn mực văn hóa"]
+        ]
+      },
+      {
+        "title": "ISO/IEC 27001 vs ISO/IEC 27002",
+        "headers": ["Tiêu chí", "ISO/IEC 27001", "ISO/IEC 27002"],
+        "rows": [
+          ["Vai trò", "Xây dựng, vận hành và chứng nhận ISMS theo PDCA", "Bộ hướng dẫn khuyến nghị gồm 127 điều kiểm soát ATTT"],
+          ["Mối quan hệ", "Cung cấp quy trình thực thi các yêu cầu của 27002", "Cung cấp nền tảng các biện pháp kiểm soát chi tiết"]
+        ]
+      }
+    ]
+  }
+]

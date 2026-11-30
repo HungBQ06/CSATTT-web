@@ -1,0 +1,1573 @@
+[
+  {
+    "id": "Q0342",
+    "chapter": 4,
+    "topic": "Mã hóa cổ điển (Affine)",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Trong mã hóa Affine, điều kiện để a hợp lệ là:",
+    "options": [
+      "ƯCLN(a, 26) = 1",
+      "ƯCLN(a, 25) = 1",
+      "ƯCLN(a, 27) = 1",
+      "ƯCLN(a, 24) = 1"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 37,
+      "originalNumber": 179
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu không giảng dạy thuật toán mã hóa Affine hay điều kiện toán học cho tham số khóa a.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0362",
+    "chapter": 5,
+    "topic": "Kiến trúc bảo mật cơ sở dữ liệu",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Kiến trúc của 1 hệ bảo mật cơ sở dữ liệu gồm các thành phần nào?",
+    "options": [
+      "Triggers, Views, Extended Stored Procedures, Database Policy Enforcing Modulo, Security Database, Security Services, Management Console.",
+      "Triggers, Views, Database Policy Enforcing Modulo, Security Database, Security Services, Management Console.",
+      "Triggers, Extended Stored Procedures, Database Policy Enforcing Modulo, Security Database, Security Services.",
+      "Views, Extended Stored Procedures, Database Policy Enforcing Modulo, Security Services, Management Console."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 43,
+      "originalNumber": 211
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu không trình bày kiến trúc hệ bảo mật cơ sở dữ liệu gồm Triggers, Views, Extended Stored Procedures, DBPEM, Security Database, Security Services, Management Console.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0363",
+    "chapter": 5,
+    "topic": "Kiến trúc bảo mật cơ sở dữ liệu",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Vai trò của Triggers trong kiến trúc của 1 hệ bảo mật cơ sở dữ liệu là:",
+    "options": [
+      "Được sử dụng để lấy dữ liệu đến từ các câu lệnh INSERT, UPDATE (để mã hóa).",
+      "Được sử dụng để lấy dữ liệu đến từ các câu lệnh SELECT (để giải mã).",
+      "Được sử dụng để kích hoạt các dịch vụ được cung cấp bởi Modulo DBPEM từ trong môi trường của hệ quản tri CSDL.",
+      "Được sử dụng để cung cấp các dịch vụ mã hóa/giải mã dữ liệu gửi đến từ các"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 43,
+      "originalNumber": 212
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu không đề cập vai trò của Triggers hay mô-đun DBPEM trong kiến trúc hệ bảo mật cơ sở dữ liệu.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 3
+  },
+  {
+    "id": "Q0364",
+    "chapter": 5,
+    "topic": "Kiến trúc bảo mật cơ sở dữ liệu",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Vai trò của Securyty Database trong kiến trúc của 1 hệ bảo mật cơ sở dữ liệu là:",
+    "options": [
+      "Được sử dụng để lưu trữ các chính sách bảo mật và các khóa giải mã",
+      "Được sử dụng để lấy dữ liệu đến từ các câu lệnh SELECT (để giải mã).",
+      "Được sử dụng để thực hiện việc bảo vệ các khóa giải mã được lưu trong CSDL bảo mật.",
+      "Được sử dụng để cập nhật thông tin lưu trong CSDL bảo mật (chủ yếu là soạn"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 45,
+      "originalNumber": 216
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu không đề cập thành phần Security Database trong kiến trúc hệ bảo mật cơ sở dữ liệu.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0365",
+    "chapter": 5,
+    "topic": "Kiến trúc bảo mật cơ sở dữ liệu",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Vai trò của Security Services trong kiến trúc của 1 hệ bảo mật cơ sở dữ liệu là:",
+    "options": [
+      "Được sử dụng để lưu trữ các chính sách bảo mật và các khóa giải mã",
+      "Được sử dụng để lấy dữ liệu đến từ các câu lệnh SELECT (để giải mã).",
+      "Được sử dụng để thực hiện việc bảo vệ các khóa giải mã được lưu trong CSDL bảo mật.",
+      "Được sử dụng để cập nhật thông tin lưu trong CSDL bảo mật (chủ yếu là soạn"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 45,
+      "originalNumber": 217
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu không đề cập thành phần Security Services trong kiến trúc hệ bảo mật cơ sở dữ liệu.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 2
+  },
+  {
+    "id": "Q0366",
+    "chapter": 5,
+    "topic": "Kiến trúc bảo mật cơ sở dữ liệu",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Vai trò của Management Console trong kiến trúc của 1 hệ bảo mật cơ sở dữ liệu là:",
+    "options": [
+      "Được sử dụng để lưu trữ các chính sách bảo mật và các khóa giải mã",
+      "Được sử dụng để lấy dữ liệu đến từ các câu lệnh SELECT (để giải mã).",
+      "Được sử dụng để thực hiện việc bảo vệ các khóa giải mã được lưu trong CSDL bảo mật.",
+      "Được sử dụng để cập nhật thông tin lưu trong CSDL bảo mật (chủ yếu là soạn"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 45,
+      "originalNumber": 218
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu không đề cập thành phần Management Console trong kiến trúc hệ bảo mật cơ sở dữ liệu.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 3
+  },
+  {
+    "id": "Q0372",
+    "chapter": 4,
+    "topic": "Mã hóa cổ điển",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Mã hóa cổ điển là gì?",
+    "options": [
+      "Là cơ sở cho việc nghiên cứu và phát triển thuật toán mã hóa đối xứng",
+      "Là mã một khoá hay mã khóa riêng hay mã khoá thỏa thuận",
+      "Là cách xử lý thông tin của thuật toán mã, giải mã, tác động của khóa vào bản mã, độ dài của khóa p",
+      "Là mã một khoá hay mã khóa riêng hay mã khoá thỏa thuận"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 47,
+      "originalNumber": 224
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu không định nghĩa khái niệm 'Mã hóa cổ điển'; đồng thời câu hỏi có phương án B và D trùng lặp hoàn toàn, phương án C bị cắt cụt.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016); các phương án còn bị lỗi trùng lặp/cắt cụt.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0373",
+    "chapter": 4,
+    "topic": "Mã hóa cổ điển",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Mã hóa cổ điển có mấy phương pháp?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 48,
+      "originalNumber": 225
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Slide Chương 4 (tr. 26) liệt kê 6 phương pháp mã hóa nói chung (thay thế, hoán vị, XOR, Vernam, sách/khóa chạy, hàm băm) chứ không phân loại nhóm 'Mã hóa cổ điển' có 2, 3, 4 hay 5 phương pháp.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0389",
+    "chapter": 4,
+    "topic": "Các phương pháp mã hóa cơ bản",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Kiểu thao tác mã hóa được sử dụng trên bản rõ?",
+    "options": [
+      "Phép thế, hoán vị, tích",
+      "Khối, dòng",
+      "Cột, dòng",
+      "Phép thế, hoán vị."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 51,
+      "originalNumber": 242
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016) để phân biệt giữa phương án A ('Phép thế, hoán vị, tích') và D ('Phép thế, hoán vị.'). Tài liệu PTIT trình bày phương pháp thay thế và hoán vị (Slide Chương 4, tr. 26-29) nhưng không giảng dạy khái niệm thao tác 'tích' (mã tích / product cipher).",
+    "auditNote": "Giáo trình PTIT không đề cập khái niệm thao tác 'tích' nên không đủ cơ sở phân biệt giữa A và D.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0391",
+    "chapter": 4,
+    "topic": "Tấn công hệ mã hóa đối xứng",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Tiếp cận tấn công mã đối xứng có mấy cách",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "5"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 51,
+      "originalNumber": 244
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu có nêu khái niệm thám mã (tr. 73) và vét cạn (tr. 80) nhưng không trình bày phân loại tổng quát số lượng cách tiếp cận tấn công mã đối xứng (2, 1, 3 hay 5 cách).",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0395",
+    "chapter": 4,
+    "topic": "Các kiểu tấn công thám mã",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Các kiểu tấn công thám mã",
+    "options": [
+      "Chỉ dùng bản mã, biết bản rõ, chọn bản rõ, chọn bản mã, chọn bản tin",
+      "Chuyển bản mã thành bản rõ, đây là quá trình ngược của mã hóa",
+      "Chọn bản rõ, chọn bản mã, chọn bản tin",
+      "Chỉ dùng bản mã, biết bản rõ, chọn bản tin"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 52,
+      "originalNumber": 248
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu chỉ nêu định nghĩa khái quát của thám mã (Slide Chương 4, tr. 15; Giáo trình tr. 73), không phân loại 5 kiểu tấn công thám mã (chỉ dùng bản mã, biết bản rõ, chọn bản rõ, chọn bản mã, chọn bản tin).",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0396",
+    "chapter": 4,
+    "topic": "Độ an toàn của hệ mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Độ an toàn trong mã đối xứng là?",
+    "options": [
+      "An toàn không điều kiện, an toàn tính toán",
+      "An toàn không điều kiện, không gồm an toàn tính toán",
+      "An toàn không điều kiện",
+      "An toàn tính toán"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 52,
+      "originalNumber": 249
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Slide Chương 4 (tr. 24) chỉ nêu độ an toàn thường đánh giá qua số lượng tính toán để phá hệ mã hóa, không trình bày cặp khái niệm 'An toàn không điều kiện' (unconditionally secure) và 'An toàn tính toán' (computationally secure).",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0397",
+    "chapter": 4,
+    "topic": "Mã thay thế cổ điển",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Mã thay thế cổ điển có mấy loại?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 52,
+      "originalNumber": 250
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu chỉ giới thiệu phương pháp thay thế dùng 1 bộ chữ mã (Caesar) hoặc nhiều bộ chữ mã (Slide Chương 4, tr. 27-28), không phân loại cụ thể 'Mã thay thế cổ điển có mấy loại' theo số lượng 2, 3, 4 hay 5.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0403",
+    "chapter": 4,
+    "topic": "Mã hóa cổ điển (Playfair)",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Mã Playfair?",
+    "options": [
+      "Mã bộ các chữ, nghĩa là mỗi chữ sẽ được mã bằng một số chữ khác nhau tùy thuộc vào các chữ mà nó đứng cạnh.",
+      "Mã bộ các ảnh, nghĩa là mỗi chữ sẽ được mã bằng một số chữ khác nhau tùy thuộc vào các chữ mà nó đứng cạnh.",
+      "Mã bộ các chữ, nghĩa là mỗi chữ sẽ không được mã bằng một số chữ khác nhau tùy thuộc vào các chữ mà nó đứng cạnh .",
+      "Không có đáp án đúng"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 54,
+      "originalNumber": 257
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Cả 6 slide và giáo trình 2016 đều không đề cập đến hệ mã Playfair.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0404",
+    "chapter": 4,
+    "topic": "Mã hóa cổ điển (Playfair)",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Ma trận Playfair là?",
+    "options": [
+      "Ma trận cỡ 5 x 5",
+      "Ma trận cỡ 3 x 3",
+      "Ma trận cỡ 4 x 4",
+      "Ma trận cỡ 16 x 4"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 54,
+      "originalNumber": 258
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu không giảng dạy về mã Playfair hay kích thước ma trận Playfair.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0405",
+    "chapter": 4,
+    "topic": "Mã hóa cổ điển (Playfair)",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Mã Playfair là?",
+    "options": [
+      "là một hệ mã hóa nhiều chữ, giảm bớt tương quan giữa văn bản mã hóa và nguyên bản bằng cách mã hóa đồng thời nhiều chữ cái của nguyên bản.",
+      "Là một hệ mã hóa nhiều chữ, tăng sự tương quan giữa văn bản mã hóa và nguyên bản bằng cách mã hóa đồng thời nhiều chữ cái của nguyên bản.",
+      "Là một hệ mã hóa nhiều chữ, tăng sự tương quan giữa văn bản mã hóa và nguyên bản bằng cách mã hóa đồng thời xóa chữ cái của nguyên bản.",
+      "Tất cả đều sai."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 54,
+      "originalNumber": 259
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu không giảng dạy về hệ mã Playfair.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0408",
+    "chapter": 4,
+    "topic": "Hàm băm (MD4)",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Kích thước đầu vào cuả khối MD4 ?",
+    "options": [
+      "64 bit",
+      "128 bit",
+      "512 bit",
+      "1024 bit"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 55,
+      "originalNumber": 262
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu chỉ liệt kê tên MD4 với độ dài giá trị băm đầu ra 128 bit (Slide Chương 4, tr. 37; Giáo trình tr. 78), không nêu kích thước khối đầu vào của MD4.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 2
+  },
+  {
+    "id": "Q0413",
+    "chapter": 4,
+    "topic": "Hàm băm (SHA-512)",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Kích thước đầu vào cuả khối SHA-512 ?",
+    "options": [
+      "128 bit",
+      "256 bit",
+      "512 bit",
+      "1024 bit"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 56,
+      "originalNumber": 267
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu chỉ liệt kê tên SHA512 thuộc họ SHA2 (Slide Chương 4, tr. 37; Giáo trình tr. 78), không trình bày kích thước khối đầu vào của SHA-512.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 3
+  },
+  {
+    "id": "Q0418",
+    "chapter": 4,
+    "topic": "Hàm băm MD5",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Những thanh ghi trong MD5 được khởi tạo theo những giá trị hex như thế nào?",
+    "options": [
+      "A=01234567; B=89abcdef; C=fedcba98; D=76543210",
+      "A=01234567; B=87654321; C=fedcba98; D=76543210",
+      "A=01234567; B= fedcba98; C=89abcdef; D=76543210",
+      "A=76543210; B=89abcdef; C=fedcba98; D=01234567"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 57,
+      "originalNumber": 272
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Slide Chương 4 (tr. 97) và Giáo trình Đậu Hoàng (2016) (tr. 93) chỉ nêu 'Các từ A, B, C, D được khởi trị bằng một hằng cố định', không nêu các giá trị hex khởi tạo cụ thể.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016) (không nêu giá trị hex khởi tạo A, B, C, D).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0421",
+    "chapter": 4,
+    "topic": "Hàm băm SHA-512",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Trong thuật toán SHA-512 Quá trình xử lý khối tin có mấy vòng? Mỗi vòng sử dụng những gì?",
+    "options": [
+      "4 vòng. Mỗi vòng sử dụng một hằng số K và 1 khối Mi.",
+      "64 vòng. Mỗi vòng sử dụng một hằng số K, 1 khối Mi và bộ đệm 8 từ ( A, B, C, D, E, F, G,H).",
+      "80 vòng. Mỗi vòng sử dụng một hằng số K và khối Mi.",
+      "80 vòng. Mỗi vòng sử dụng một hằng số K, bộ đệm 8 từ ( A, B, C, D, E, F, G,H)"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 58,
+      "originalNumber": 275
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Tài liệu chỉ mô tả chi tiết quá trình xử lý của MD5 và SHA1 (Giáo trình tr. 93-95), không trình bày số vòng lặp hay cấu trúc bộ đệm 8 từ của SHA-512.",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016).",
+    "previousCorrectIndex": 3
+  },
+  {
+    "id": "Q0422",
+    "chapter": 4,
+    "topic": "Hàm băm MD5",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Bước 1 của thuật toán MD5 Thông điệp được mở rộng sao cho nó còn thiếu 64 bit nữa thì sẽ có một độ dài chia hết cho 512. Các bit gắn thêm vào phía sau như thế nào?",
+    "options": [
+      "Các bit gắn thêm vào phía sau bắt đầu một bit 1, sau đó các bit 0 được thêm vào để có một độ dài đồng dư với 448 môđun 512.",
+      "Các bit gắn thêm vào phía sau toàn bit 0 được thêm vào để có một độ dài đồng dư với 448 môđun 512.",
+      "Các bit gắn thêm vào phía sau toàn bit 1 được thêm vào để có một độ dài đồng dư với 448 môđun 512.",
+      "Các bit gắn thêm vào phía sau bắt đầu một bit 0, sau đó các bit 1 được thêm vào để có một độ dài đồng dư với 448 môđun 512."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 58,
+      "originalNumber": 276
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 slide bài giảng PTIT và Giáo trình Đậu Hoàng (2016). Slide Chương 4 (tr. 97) và Giáo trình Đậu Hoàng (2016) (tr. 93) chỉ nêu 'Nếu kích thước thông điệp không là bội số của 512 thì nối thêm số bít còn thiếu', không nêu quy tắc padding chi tiết (bắt đầu bằng bit 1 rồi các bit 0 tới đồng dư 448 mod 512).",
+    "auditNote": "Ngoài phạm vi 6 slide PTIT và Giáo trình Đậu Hoàng (2016) (không nêu chi tiết quy tắc padding bit của MD5).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0423",
+    "chapter": 4,
+    "topic": "Hàm băm",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Trong thuật toán SHA-512 Thông điệp được mở rộng sao cho nó còn thiếu bao nhiêu bit nữa thì sẽ có một độ dài chia hết cho 1024.",
+    "options": [
+      "64 bit",
+      "128 bit",
+      "512 bit",
+      "1024 bit"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 59,
+      "originalNumber": 277
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): tài liệu chỉ liệt kê tên SHA512 thuộc họ SHA2 với đầu ra 512 bit (Slide Chương 4, trang 37; Giáo trình 2016, trang 78), không trình bày cấu trúc mở rộng/đệm khối 1024 bit của SHA-512.",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0424",
+    "chapter": 4,
+    "topic": "Hàm băm",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "SHS là viết tắt của từ gì?",
+    "options": [
+      "Secure Hash Standard",
+      "Securitization Hash Standard",
+      "Securiti Hash Standard",
+      "Secure Hash Securitization"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 59,
+      "originalNumber": 278
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): thuật ngữ viết tắt SHS (Secure Hash Standard) không được đề cập trong các slide hay giáo trình (tài liệu chỉ nêu SHA - Secure Hash Algorithm / Secure Hash Function).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0427",
+    "chapter": 4,
+    "topic": "Mã hóa khóa bất đối xứng",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Trong các thư mục tấn công RSA được lưu ý, không có:",
+    "options": [
+      "Tấn công bản rõ",
+      "Tấn công tính toán thời gian",
+      "Tấn công toán học",
+      "Tấn công brute force"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 59,
+      "originalNumber": 281
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): tài liệu chỉ nêu yêu cầu sinh khóa p, q và rủi ro khi chọn e nhỏ hoặc d nhỏ trong RSA (Slide Chương 4, trang 78–81; Giáo trình 2016, trang 89–90), không đề cập danh mục phân loại các dạng tấn công RSA (như tấn công tính toán thời gian).",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0438",
+    "chapter": 4,
+    "topic": "Mã hóa khóa bất đối xứng",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Sự an toàn của khoá Diffe Hellman dựa trên ?",
+    "options": [
+      "độ khó của bài toán Logarit rời rạc",
+      "việc trao đổi kênh riêng của hai người sử dụng",
+      "thông qua bên đối tác thứ ba đáng tin cậy",
+      "độ bảo mật của khoá dùng chung cũ."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 65,
+      "originalNumber": 293
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): tài liệu chỉ nhắc tên Whitman Diffie và Martin Hellman trong phần lịch sử mã hóa năm 1976 (Slide Chương 4, trang 19), không trình bày giao thức trao đổi khóa Diffie-Hellman hay bài toán logarit rời rạc.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0439",
+    "chapter": 4,
+    "topic": "Mã hóa khóa bất đối xứng",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Trao đổi khoá Diffie Hellman là thủ tục giữa 2 người sử dụng để",
+    "options": [
+      "trao đổi khoá mật bằng khoá công khai",
+      "trao đổi khoá công khai",
+      "trao đổi xác nhận khoá công khai (gồm khoá công khai và danh tính)",
+      "trao đổi khoá mật mới bằng khoá mật cũ"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 65,
+      "originalNumber": 294
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): Slide Chương 4 (trang 19) chỉ nêu Diffie và Hellman đưa ra khái niệm mã hóa bất đối xứng giúp trao đổi khóa dễ dàng hơn, không trình bày thủ tục trao đổi khóa Diffie-Hellman giữa 2 người dùng.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0445",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "IPsec không phải là một giao thức đơn lẻ mà là một bộ giao thức cung cấp những khả năng nào?",
+    "options": [
+      "Cung cấp tính toàn vẹn dữ liệu, xác thực, quyền riêng tư.",
+      "Cung cấp bảo mật cho lưu lượng giao vận TCP hoặc UDP.",
+      "Trao đổi dữ liệu thông qua đường hầm giữa hai điểm cuối IP.",
+      "Cung cấp dịch vụ VPN, bảo mật cho thương mại điện tử."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 67,
+      "originalNumber": 300
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): tài liệu chỉ liệt kê tên IPSec trong danh sách các giao thức đảm bảo ATTT dựa trên mã hóa (Slide Chương 4, trang 128) mà không trình bày chi tiết cấu trúc bộ giao thức hay các khả năng cụ thể của IPSec.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0446",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Khái niệm trung tâm sử dụng trong IPsec là gì?",
+    "options": [
+      "Security associantion (SA).",
+      "Certificate Authority (CA).",
+      "Registration Authority (RA).",
+      "Certificate Repository (CR)."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 67,
+      "originalNumber": 301
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): khái niệm Security Association (SA) trong IPSec không được đề cập trong các slide hay giáo trình.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0447",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Trong IPsec, khái niệm Security Associantion (SA) là gì?",
+    "options": [
+      "SA là một điểm cuối (máy chủ IP hoặc cổng bảo mật IP) cung cấp xác thực và mã hóa lưu lượng.",
+      "SA là một kết nối logic đơn giản giữa hai điểm cuối IP cung cấp các dịch vụ bảo mật cho lưu lượng.",
+      "SA là một kết nối đa hướng giữa các điểm đầu cuối IP cung cấp các thủ tục IP Authentication Header (AH) hoặc IP Encapsulating Security Payload (ESP).",
+      "SA là một giao thức cung cấp tính toàn vẹn của dữ liệu, xác thực, quyền riêng tư và không từ chối cho giao thức IP."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 67,
+      "originalNumber": 302
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): khái niệm và định nghĩa Security Association (SA) của IPSec không nằm trong nội dung 6 slide và giáo trình 2016.",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0448",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Trong giao thức bảo mật IPsec việc dùng các thủ tục bảo mật AH được xác định như thế nào?",
+    "options": [
+      "Trong IP header, đặt giá trị 50 vào trường Protocol của IPv4 hoặc Next Header của IPv6.",
+      "Trong IP header, đặt giá trị 51 vào trường Protocol của IPv4 hoặc Next Header của IPv6.",
+      "Trong IP header, đặt giá trị 52 vào trường Protocol của IPv4 hoặc Next Header của IPv6.",
+      "Trong IP header, đặt giá trị 53 vào trường Protocol của IPv4 hoặc Next Header của IPv6."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 68,
+      "originalNumber": 303
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): giao thức con AH và mã trường Protocol/Next Header (51) trong IP header không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0449",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Trong giao thức bảo mật IPsec việc dùng các thủ tục bảo mật ESP được xác định như thế nào?",
+    "options": [
+      "Trong IP header, đặt giá trị 50 vào trường Protocol của IPv4 hoặc Next Header của IPv6.",
+      "Trong IP header, đặt giá trị 51 vào trường Protocol của IPv4 hoặc Next Header của IPv6.",
+      "Trong IP header, đặt giá trị 52 vào trường Protocol của IPv4 hoặc Next Header của IPv6.",
+      "Trong IP header, đặt giá trị 53 vào trường Protocol của IPv4 hoặc Next Header của IPv6."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 68,
+      "originalNumber": 304
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): giao thức con ESP và mã trường Protocol/Next Header (50) trong IP header không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0450",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "IPsec thiết lập và duy trì các Security Associantion (SA). Với kịch bản cung cấp bảo mật trong giao tiếp 02 chiều (hay bi-directional) giữa 02 điểm cuối, chúng ta cần thiết lập bao nhiêu SA?",
+    "options": [
+      "Không thể thiết lập SA trong kịch bản này.",
+      "Chỉ cần thiết lập 01 SA.",
+      "Cần thiết lập 01 SA cho mỗi hướng.",
+      "Cần thiết lập 02 SA cho mỗi hướng."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 68,
+      "originalNumber": 305
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): cơ chế thiết lập Security Association (SA) đơn hướng/hai chiều của IPSec không được trình bày trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 2
+  },
+  {
+    "id": "Q0452",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Hai giao thức IPsec: IP Authentication Header (AH) và IP Encapsulating Security Payload (ESP), giao thức nào cung cấp các cơ chế bảo mật?",
+    "options": [
+      "AH cung cấp xác thực nguồn, toàn vẹn dữ liệu, và bảo mật.",
+      "ESP cung cấp xác thực nguồn, toàn vẹn dữ liệu, và bảo mật.",
+      "AH và ESP không cung cấp các cơ chế an toàn và bảo mật.",
+      "AH và ESP sử dụng mã hóa DES hoặc AES (chế độ CBC) để cung cấp bảo mật."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 69,
+      "originalNumber": 307
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): hai giao thức con AH và ESP cùng sự khác biệt về dịch vụ bảo mật giữa chúng không được trình bày trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0454",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Giao thức IPsec là giao thức bảo mật ở lớp mạng, hoạt động với hai mode đó là gì?",
+    "options": [
+      "IPv4 mode và IPv6 mode.",
+      "IP AH mode và IP ESP mode.",
+      "Datagram mode và Payload mode.",
+      "Transport mode và Tunnel mode."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 69,
+      "originalNumber": 309
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): hai chế độ hoạt động Transport mode và Tunnel mode của IPSec không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 3
+  },
+  {
+    "id": "Q0455",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Các giao thức được dùng để quản lý tự động Security Associantion (SA)/key trong IPsec là gì?",
+    "options": [
+      "AH key, ESP key, SA key, RA key.",
+      "IP AH, IP ESP và IP Key Exchange.",
+      "ISAKMP, OAKLEY, IKE, Photuris.",
+      "SSLv2.0, SSLv3.0, TLSv1.2, TLSv1.3."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 69,
+      "originalNumber": 310
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): các giao thức quản lý khóa/SA tự động của IPSec (ISAKMP, OAKLEY, IKE, Photuris) không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 2
+  },
+  {
+    "id": "Q0456",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Quá trình bắt tay giao thức TLS v1.3 bao gồm các giai đoạn nào?",
+    "options": [
+      "Có 03 giai đoạn: Client Hello, Server Hello, Finished.",
+      "Có 03 giai đoạn: Encrypted Extensions, Certificate Request, Message Authentication.",
+      "Có 03 giai đoạn: Hanshake, Resuming, Finished.",
+      "Có 03 giai đoạn: Key Exchange, Server Parameters, Authentication."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 70,
+      "originalNumber": 311
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): Slide Chương 4 (trang 129) chỉ nhắc tên phiên bản \"TLS 1.3 (2015 – draft)\", không trình bày chi tiết 3 giai đoạn bắt tay của TLS v1.3.",
+    "previousCorrectIndex": 3
+  },
+  {
+    "id": "Q0457",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Quá trình bắt tay giao thức TLS v1.3 bao gồm 03 giai đoạn, giai đoạn nào không được mã hóa?",
+    "options": [
+      "Giai đoạn Key Exchange.",
+      "Giai đoạn Hanshake.",
+      "Giai đoạn Server Parameters.",
+      "Giai đoạn bắt tay TCP."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 70,
+      "originalNumber": 312
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): cơ chế mã hóa các giai đoạn trong quá trình bắt tay TLS v1.3 không được trình bày trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0458",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Quá trình bắt tay giao thức TLS v1.3 bao gồm 03 giai đoạn, các giai đoạn nào được mã hóa?",
+    "options": [
+      "Giai đoạn Key Exchange, Authentication.",
+      "Giai đoạn Server Parameters, Authentication.",
+      "Giai đoạn Key Exchange, Server Parameters.",
+      "Giai đoạn Key Exchange, Server Parameters, Authentication."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 70,
+      "originalNumber": 313
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): chi tiết các giai đoạn được mã hóa trong quá trình bắt tay TLS v1.3 không được trình bày trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0459",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "TLS v1.3 là giao thức bảo mật độc lập với ứng dụng qua Internet cho giao thức HTTPS, dữ liệu ứng dụng được trao đổi sau khi thực hiện điều gì?",
+    "options": [
+      "Bắt tay 03 bước TCP trước khi client có thể bắt đầu nhận dữ liệu.",
+      "Bắt tay giao thức TLS 03 giai đoạn, sau đó là trao đổi dữ liệu thực tế.",
+      "Bắt tay 03 Round-trip time (RTT) kiểm tra dữ liệu đi từ điểm yêu cầu đến điểm kết thúc.",
+      "Bắt tay 01 Round-trip time (RTT) kiểm tra kết nối đã được khởi tạo hay chưa."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 70,
+      "originalNumber": 314
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): cấu trúc 3 giai đoạn bắt tay và cơ chế RTT của TLS v1.3 không được trình bày trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0460",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Giao thức an toàn nào được thiết kế để hoạt động trên giao thức giao vận UDP?",
+    "options": [
+      "TLS và SSL.",
+      "TLS.",
+      "SSL.",
+      "DTLS."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 71,
+      "originalNumber": 315
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): giao thức DTLS (Datagram Transport Layer Security) trên UDP không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 3
+  },
+  {
+    "id": "Q0462",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Các khóa mật mã sử dụng trong mã hóa và xác thực thông điệp cho giao thức Transport Layer Security (TLS 1.3) là gì?",
+    "options": [
+      "Hai khóa mã hóa cho dữ liệu, hai khóa MAC cho dữ liệu (client-to-server, server- to-client).",
+      "Một Khóa MAC cho dữ liệu client-to-server, một khóa mã hóa cho dữ liệu server-to-client.",
+      "Dùng một khóa master secret (MS) cho nhiều hơn một chức năng mật mã.",
+      "Dùng Key Derivation Function (KDF) để tạo khóa phiên cho mỗi lần mã hóa và xác thực."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 71,
+      "originalNumber": 317
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): chi tiết cấu trúc khóa phiên (KDF, khóa client-to-server/server-to-client, master secret) trong TLS 1.3 không được trình bày trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0463",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Trong giao thức Transport Layer Security (TLS 1.3) để chống tấn công trên luồng dữ liệu (re-ordering, replay) sử dụng giải pháp nào?",
+    "options": [
+      "Sử dụng giao thức giao vận khác thay vì TCP.",
+      "Sử dụng TLS sequence number, sử dụng số nounce (số dùng một lần trong đời).",
+      "Sử dụng MAC cho mỗi bản ghi client-to-server (ngắt luồng trongmỗi bản ghi).",
+      "Sử dụng API mà TLS cung cấp, ứng dụng nào cũng có thể sử dụng."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 71,
+      "originalNumber": 318
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): cơ chế chống tấn công re-ordering/replay bằng TLS sequence number và nonce trong TLS 1.3 không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0464",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Giao thức Transport Layer Security (TLS v1.3) sử dụng bao nhiêu bộ mật mã (cipher suites)?",
+    "options": [
+      "Hỗ trợ 37 cipher suites.",
+      "Hỗ trợ 319 cipher suites.",
+      "Hỗ trợ 5 cipher suites.",
+      "Hỗ trợ 32 cipher suites."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 72,
+      "originalNumber": 319
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): số lượng bộ mật mã (cipher suites) được hỗ trợ trong TLS v1.3 không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 2
+  },
+  {
+    "id": "Q0465",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Pretty Good Privacy (PGP) lưu chuỗi khóa công khai gồm những khóa nào?",
+    "options": [
+      "Tất cả các khóa công khai trên máy chủ khóa PGP.",
+      "Các danh sách khóa công khai được người dùng bình chọn.",
+      "Các khóa công khai từ những cá nhân mà người dùng biết và tin tưởng.",
+      "Các khóa công khai lấy từ bên thứ ba (như các trung tâm xác thực khóa – CA)."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 72,
+      "originalNumber": 320
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): Slide Chương 4 (trang 139–143) chỉ giới thiệu khái quát và mô hình mã hóa/xác thực của PGP, không trình bày cơ chế chuỗi khóa công khai (public key ring) hay mô hình Web of Trust của PGP.",
+    "previousCorrectIndex": 2
+  },
+  {
+    "id": "Q0466",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Nêu ví dụ về sự kết hợp băm (hashing), nén (compression), khóa bí mật (SKC) và khóa công khai (PKC) trong Pretty Good Privacy (PGP)?",
+    "options": [
+      "SHA hoặc MD5 để băm thông điệp; CAST, Triple-DES hoặc IDEA để mã hóa; RSA hoặc Diffe-Hellman để trao đổi khóa và chữ ký số.",
+      "HMAC hoặc MAC để băm thông điệp; SHA, IDEA hoặc MD5 để mã hóa; RSA hoặc Diffe-Hellman để trao đổi khóa và chữ ký số.",
+      "MD2, MD4, MD5 đề băm thông điệp; DES, AES để mã hóa; RSA hoặc Diffe- Hellman để trao đổi khóa và chữ ký số.",
+      "MD5 để băm thông điệp, RC5 hoặc RC6 để mã hóa; tiêu chuẩn mã hóa công khai (PKCS) để trao đổi khóa và chữ ký số."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 72,
+      "originalNumber": 321
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): Slide Chương 4 (trang 139–143) không liệt kê danh sách các thuật toán cụ thể (như CAST, IDEA, Triple-DES) được kết hợp trong PGP, nên không đủ cơ sở phân biệt giữa các phương án liệt kê thuật toán hợp lệ.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0467",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Pretty Good Privacy (PGP) có sẵn như một plug-in cho các ứng dụng nào?",
+    "options": [
+      "Facebook, Linkedin, Telegram, Tictok,…",
+      "Apple Mail, Gmail, Microsoft Outlook, Proton Mail,…",
+      "Microsoft Office, Libre Office, Open Office, AO Office,…",
+      "Google Chrome, Mozilla Firefox, Safari, Microsoft Edge,…"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 72,
+      "originalNumber": 322
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): tài liệu không đề cập các ứng dụng hỗ trợ plug-in PGP (như Apple Mail, Gmail, Microsoft Outlook, Proton Mail).",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0468",
+    "chapter": 5,
+    "topic": "Xác thực và điều khiển truy nhập",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Kerboros là một sơ đồ xác thực được sử dụng phổ biến trên Internet, nó xác thực theo cách nào?",
+    "options": [
+      "User-to-User.",
+      "User-to-Server.",
+      "Client-to-Server.",
+      "Host-to-Host."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 73,
+      "originalNumber": 323
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): Kerberos chỉ được nhắc tên một lần trong danh sách ứng dụng của mã hóa (Slide Chương 4, trang 25; Giáo trình 2016, trang 75), không trình bày mô hình xác thực của Kerberos.",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0469",
+    "chapter": 5,
+    "topic": "Xác thực và điều khiển truy nhập",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Kerberos xác minh tính hợp lệ của người sử dụng trong hệ thống như thế nào?",
+    "options": [
+      "Người sử dụng cung cấp khóa công khai hợp lệ được Authentcation Server xác minh.",
+      "Người sử dụng cung cấp khóa bí mật được cấp riêng khi đăng ký vào Kerberos.",
+      "Người sử dụng cung cấp khóa xác thực nhận từ Key Distribution Center (KDC).",
+      "Người sử dụng cung cấp được khóa phiên TGS và phiếu cấp vé (TGT)."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 73,
+      "originalNumber": 324
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): quy trình xác minh người dùng qua AS, KDC, TGS và TGT trong Kerberos không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 3
+  },
+  {
+    "id": "Q0470",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Secure Multipurpose Internet Mail Extensions (S/MINE) là gì?",
+    "options": [
+      "S/MIME là một tiêu chuẩn IETF để sử dụng mã hóa đối xứng và xác thực nội dung e-mail.",
+      "S/MIME là một tiêu chuẩn IETF để sử dụng bổ sung chữ ký số và nhận e-mail an toàn.",
+      "S/MIME là một tiêu chuẩn IETF để sử dụng mã hóa dựa trên khóa công khai và ký e-mail.",
+      "S/MIME là một tiêu chuẩn IETF để sử dụng cho các tin nhắn MINE và PKCS #7 của RSA."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 73,
+      "originalNumber": 325
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): tiêu chuẩn bảo mật email S/MIME không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 2
+  },
+  {
+    "id": "Q0471",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Để sử dụng chức năng S/MIME của ứng dụng e-mail client, chúng ta cần điều kiện gì?",
+    "options": [
+      "Chỉ cần có phần mềm quản lý thư điện tử.",
+      "Không cần điều kiện gì, nó là plug-in có sẵn.",
+      "Phải có chứng chỉ S/MIME.",
+      "Phải có khóa cá nhân và lưu khóa công khai của Mail Server."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 73,
+      "originalNumber": 326
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): điều kiện sử dụng chức năng S/MIME (chứng chỉ S/MIME) không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 2
+  },
+  {
+    "id": "Q0472",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Secure Multipurpose Internet Mail Extensions (S/MINE) được thiết kế để mã hóa theo mô hình nào?",
+    "options": [
+      "Client-to-Client.",
+      "Server-to-Server.",
+      "Client-to-Server.",
+      "Server-to-Client."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 74,
+      "originalNumber": 327
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): mô hình mã hóa của S/MIME không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0474",
+    "chapter": 5,
+    "topic": "Bảo mật cơ sở dữ liệu",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Kiến trúc của 1 hệ bảo mật cơ sở dữ liệu gòm các thành phần nào?",
+    "options": [
+      "Triggers, Views, Extended Stored Procedures, Database Policy Enforcing Modulo, Security Database, Security Services, Management Console.",
+      "Triggers, Views, Database Policy Enforcing Modulo, Security Database, Security Services, Management Console.",
+      "Triggers, Extended Stored Procedures, Database Policy Enforcing Modulo, Security Database, Security Services.",
+      "Views, Extended Stored Procedures, Database Policy Enforcing Modulo, Security Services, Management Console."
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 78,
+      "originalNumber": 344
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): kiến trúc hệ bảo mật CSDL gồm Triggers, Views, Extended Stored Procedures, DBPEM, Security Database, Security Services, Management Console không có trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0475",
+    "chapter": 5,
+    "topic": "Bảo mật cơ sở dữ liệu",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Vai trò của Securyty Databace trong kiến trúc của 1 hệ bảo mật cơ sở dữ liệu là:",
+    "options": [
+      "Được sử dụng để lưu trữ các chính sách bảo mật và các khóa giải mã",
+      "Được sử dụng để lấy dữ liệu đến từ các câu lệnh SELECT (để giải mã).",
+      "Được sử dụng để thực hiện việc bảo vệ các khóa giải mã được lưu trong CSDL bảo mật.",
+      "Được sử dụng để cập nhật thông tin lưu trong CSDL bảo mật (chủ yếu là soạn thảo"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 80,
+      "originalNumber": 349
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): thành phần Security Database trong kiến trúc hệ bảo mật CSDL không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0478",
+    "chapter": 4,
+    "topic": "Hàm băm",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Trong thuật toán SHA 512 Quá trình xử lý khối tin có mấy vòng? Mỗi vòng sử dụng những gì?",
+    "options": [
+      "4 vòng. Mỗi vòng sử dụng một hằng số K và 1 khối Mi.",
+      "64 vòng. Mỗi vòng sử dụng một hằng số K, 1 khối Mi và bộ đệm 8 từ ( A, B, C, D, E, F, G,H).",
+      "80 vòng. Mỗi vòng sử dụng một hằng số K và khối Mi.",
+      "80 vòng. Mỗi vòng sử dụng một hằng số K, bộ đệm 8 từ ( A, B, C, D, E, F, G,H)"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 96,
+      "originalNumber": 437
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): tài liệu chỉ mô tả cấu trúc vòng lặp của MD5 (4 vòng, state 4 từ) và SHA1 (80 vòng, state 5 từ), không trình bày số vòng và cấu trúc bộ đệm 8 từ của SHA-512.",
+    "previousCorrectIndex": 3
+  },
+  {
+    "id": "Q0479",
+    "chapter": 4,
+    "topic": "Hàm băm",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Trong thuật toán SHA 512 Thông điệp được mở rộng sao cho nó còn thiếu bao nhiêu bit nữa thì sẽ có một độ dài chia hết cho 1024.",
+    "options": [
+      "64 bit",
+      "128 bit",
+      "512 bit",
+      "1024 bit"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 97,
+      "originalNumber": 439
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): tài liệu chỉ liệt kê tên SHA512 thuộc họ SHA2 (Slide Chương 4, trang 37), không trình bày quy tắc mở rộng/đệm khối 1024 bit của SHA-512.",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0485",
+    "chapter": 5,
+    "topic": "Bảo mật cơ sở dữ liệu",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Vai trò của Managerment Console trong kiến trúc của 1 hệ bảo mật csdl là:",
+    "options": [
+      "Được sử dụng để lưu trữ các chính sách bảo mật và các khoá giải mã",
+      "Được sử dụng để cập nhật thông tin lưu trong csdl bảo mật (chủ yếu là soạn thảo thành các chính sách bảo mật) và thực hiện thao tác bảo vệ một trường nào đó trong csdl để đảm bảo tối đa tính bảo mật, thông tin được trao đổi.",
+      "Được sử dụng để lấy dữ liệu đến từ các câu lệnh Select (để giải mã)",
+      "Được sử dụng để thực hiện việc bảo vệ các khoá giải mã được lưu trong csdl bảo mật"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 99,
+      "originalNumber": 453
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): thành phần Management Console trong kiến trúc hệ bảo mật CSDL không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0486",
+    "chapter": 5,
+    "topic": "Bảo mật cơ sở dữ liệu",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Vai trò của Triggers trong kiến trúc của 1 hệ bảo mật csdl là?",
+    "options": [
+      "Được sử dụng để lấy dữ liệu đến từ các câu lệnh Select (để giải mã)",
+      "Được sử dụng để lấy dữ liệu đến từ các câu lệnh Insert, Update (để mã hoá)",
+      "Được sử dụng để kích hoạt các dịch vụ được cung cấp bởi Modulo DBPEM từ trong môi trường của hệ quản trị csdl.",
+      "Được sử dụng để cung cấp các dịch vụ mã hoá/giải mã dữ liệu gửi đến từ các"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 99,
+      "originalNumber": 454
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): thành phần Triggers và mô-đun DBPEM trong kiến trúc hệ bảo mật CSDL không được đề cập trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 3
+  },
+  {
+    "id": "Q0488",
+    "chapter": 4,
+    "topic": "Các phương pháp mã hóa cổ điển",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Cho bản mã RXVA, khoá k là KP. Khi giải mã bản mã với khoá k theo hệ mã Vigenere ta sẽ thu được bản rõ nào sau đây?",
+    "options": [
+      "Bill",
+      "Hill",
+      "Sice",
+      "Viet"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 100,
+      "originalNumber": 456
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): hệ mã Vigenere (và công thức dịch bảng chữ cái 0–25 theo khóa lặp) không được giảng dạy trong 6 slide hay giáo trình (tài liệu chỉ trình bày Caesar, thay thế 4 bộ chữ mã, hoán vị, XOR, Vernam 1–26 và mã sách).",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0493",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "quá trình bắt tay giao thức TLS v1.3 bao gồm 3 giai đoạn, giai đoạn nào không được mã hoá?",
+    "options": [
+      "Giai đoạn bắt tay TCP",
+      "Giai đoạn Hanshake",
+      "Giai đoạn Server Parameters",
+      "Giai đoạn key Exchange"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 102,
+      "originalNumber": 465
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): chi tiết 3 giai đoạn bắt tay và giai đoạn không mã hóa của TLS v1.3 không được trình bày trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 3
+  },
+  {
+    "id": "Q0495",
+    "chapter": 4,
+    "topic": "Các phương pháp mã hóa cổ điển",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Cho bản rõ NHAI, khoá k là HOA. Khi mã hoá bản rõ với khoá k theo hệ mã Vigenere ta sẽ thu được bản mã nào sau đây?",
+    "options": [
+      "UVAK",
+      "UVAP",
+      "VUBP",
+      "VUAL"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 102,
+      "originalNumber": 467
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): hệ mã Vigenere và công thức mã hóa theo khóa lặp không được giảng dạy trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 1
+  },
+  {
+    "id": "Q0498",
+    "chapter": 4,
+    "topic": "Các phương pháp mã hóa cổ điển",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Cho bản mã AGTA, khoá k là AM. Khi giải mã bản mã với khoá k theo hệ mã Vigenere ta sẽ thu được bản rõ nào sau đây?",
+    "options": [
+      "auto",
+      "into",
+      "atin",
+      "tobe"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 103,
+      "originalNumber": 470
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): hệ mã Vigenere và công thức giải mã theo khóa lặp không được giảng dạy trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 0
+  },
+  {
+    "id": "Q0501",
+    "chapter": 4,
+    "topic": "Các giao thức đảm bảo ATTT dựa trên mã hóa",
+    "type": "mcq",
+    "origin": "extracted",
+    "question": "Các khoá mật mã sử dụng trong mã hoá và xác thực thông điệp cho giao thức Transport Layer Security (TLS 1.3) là gì?",
+    "options": [
+      "Dùng một khoá master secret (MS) cho nhiều hơn một chức năng mật mã",
+      "Một khoá MAC cho dữ liệu client-to-sever, một khoá mã hoá cho dữ liệu server- to-client",
+      "Hai khoá mã hoá cho dữ liệu, hai khoá MAC cho dữ liệu (client-to-server, server- to-client)",
+      "Dùng Key Derivation Function (KDF) để tạo khoá phiên cho mỗi lần mã hoá và xác thực"
+    ],
+    "source": {
+      "file": "[studocu.com] - Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301.pdf",
+      "pdfUrl": "/pdfs/studocu-aws301.pdf",
+      "page": 104,
+      "originalNumber": 474
+    },
+    "reasoningType": "no_basis",
+    "verificationStatus": "unverified",
+    "correctIndex": -1,
+    "explanation": "Không có cơ sở trong 6 bộ slide chính thức và Giáo trình Đậu Hoàng (2016): chi tiết cấu trúc khóa phiên (KDF, master secret, khóa mã hóa/MAC theo chiều) của TLS 1.3 không được trình bày trong 6 slide hay giáo trình.",
+    "previousCorrectIndex": 2
+  }
+]
